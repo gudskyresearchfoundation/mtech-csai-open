@@ -4,7 +4,7 @@
 
 Slide decks, notes, practice problems, code and last-minute revision pages for every subject, maintained by [Gudsky Research Foundation](https://gudsky.org) and contributors. Any M.Tech student, from any university, can use them.
 
-> **Status: early stage.** The structure below is the plan and will be updated soon. Right now only the **Foundation Mathematics** slide decks (PPT) are available. The other folders are being filled in.
+> **Status: early stage.** The structure below is the plan and will be updated soon. Right now slide decks (PPT) are available for **Foundation Mathematics**, **Advanced Algorithms**, **Machine Learning** and **Research Methodology and IPR**. The other folders are being filled in.
 
 ---
 
@@ -24,13 +24,13 @@ mtech-csai-open/
 │   ├── Practice Problems/           questions with answers
 │   └── Last Minute Revision/        quick-revision HTML pages
 │
-├── Advanced Algorithms/             <- planned
-├── Machine Learning/                <- planned
+├── Advanced Algorithms/             <- available (PPT)
+├── Machine Learning/                <- available (PPT)
 ├── Deep Learning/                   <- planned
 ├── Natural Language Processing/     <- planned
 ├── Computer Vision/                 <- planned
 ├── Reinforcement Learning/          <- planned
-├── Research Methodology and IPR/    <- planned
+├── Research Methodology and IPR/    <- available (PPT)
 └── ...more subjects to come
 ```
 
@@ -49,6 +49,9 @@ mtech-csai-open/
 | Subject | PPT | Code | Notes | Practice Problems | Last Minute Revision |
 |---|:-:|:-:|:-:|:-:|:-:|
 | [Foundation Mathematics](Foundation%20Mathematics/) | Yes (8 units) | Soon | Soon | Soon | Soon |
+| [Advanced Algorithms](Advanced%20Algorithms/) | Yes (8 units) | Soon | Soon | Soon | Soon |
+| [Machine Learning](Machine%20Learning/) | Yes (7 units) | Soon | Soon | Soon | Soon |
+| [Research Methodology and IPR](Research%20Methodology%20and%20IPR/) | Yes (1 deck) | Soon | Soon | Soon | Soon |
 | All other subjects | Soon | Soon | Soon | Soon | Soon |
 
 ### Foundation Mathematics: units available
@@ -63,6 +66,29 @@ mtech-csai-open/
 8. Stochastic Processes (Markov chains, hidden Markov models, MCMC, Gaussian processes)
 
 Each deck has 200 slides, from Basic to Advanced, with a practice set at the end of every module.
+
+### Advanced Algorithms: units available
+
+1. Algorithm Analysis and Design Paradigms
+2. Advanced Trees, Heaps and Hashing
+3. Graph Algorithms and Network Analysis
+4. Randomised, Approximation and Streaming Algorithms
+5. Similarity Search and Retrieval Structures
+6. Strings, Geometry and Algebraic Algorithms
+7. Optimisation, Online Algorithms and Complexity
+8. Modern Computation Models and Research Frontiers
+
+The course title on the slides is *Advanced Data Structures and Algorithms*. Each deck has 200 slides in 16 modules, from Basic to Advanced, with a practice set at the end of every module.
+
+### Machine Learning: units available
+
+0. Mathematical Bridge
+1. Statistical Learning Framework
+2. Advanced Supervised Learning
+3. Probabilistic Models and Inference
+4. Unsupervised and Representation Learning
+5. Ensembles and Neural Networks
+6. Evaluation, Selection and Reliability
 
 ## How to use
 
